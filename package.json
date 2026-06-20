@@ -17,9 +17,9 @@
     "migrations": "./src/migration.json"
   },
   "dependencies": {
-    "@angular-devkit/core": "^8.3.20",
-    "@angular-devkit/schematics": "^8.3.20",
-    "@schematics/angular": "^8.3.20",
+    "@angular-devkit/core": "^22.0.1",
+    "@angular-devkit/schematics": "^22.0.1",
+    "@schematics/angular": "^22.0.1",
     "@types/jasmine": "^3.3.9",
     "@types/node": "^8.0.31",
     "jasmine": "^3.3.1",
